@@ -16,7 +16,7 @@ jobs:
 
       - name: Extract Android project
         run: |
-          unzip -q Project-Shield-v9.0.0.zip -d source
+          unzip -q Project-Shield-v10.0.0.zip -d source
           test -f source/ProjectShield/gradlew
 
       - name: Set up Java 17
