@@ -14,11 +14,13 @@ jobs:
     steps:
       - name: Checkout repository
         uses: actions/checkout@v4
-            - name: Restore persistent debug keystore
+
+      - name: Restore persistent debug keystore
         uses: actions/cache@v4
         with:
           path: ~/.config/.android/debug.keystore
           key: project-shield-debug-keystore-v1
+
       - name: Extract Android project
         run: |
           unzip Project-Shield-v10.1.1.zip -d source
