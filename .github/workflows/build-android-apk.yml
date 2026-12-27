@@ -18,9 +18,8 @@ jobs:
       - name: Restore persistent debug keystore
         uses: actions/cache@v4
         with:
-          path: ~/.config/.android/debug.keystore
-          key: project-shield-debug-keystore-v1
-
+          path: ~/.android/debug.keystore
+          key: project-shield-debug-keystore-v2
       - name: Extract Android project
         run: |
           unzip -o Project-Shield-v10.2.0.zip -d source
